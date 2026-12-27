@@ -11,27 +11,22 @@
     },
     {
         "folder": "PIECE_SLIDE",
-        "version": "1.0.2",
+        "version": "1.0.3",
         "download_url": "https://www.hyakusyouen.com/app/download/13561025549/PIECE_SLIDE.zip?t=1798249379"
     },
     {
         "folder": "RENMOKU",
-        "version": "1.0.2",
+        "version": "1.0.4",
         "download_url": "https://www.hyakusyouen.com/app/download/13561025549/RENMOKU.zip?t=1798249379"
     },
     {
         "folder": "LINE_REMOVE",
-        "version": "1.0.2",
+        "version": "1.0.5",
         "download_url": "https://www.hyakusyouen.com/app/download/13561025549/LINE_REMOVE.zip?t=1798249379"
     },
     {
         "folder": "JUZUJUZU",
-        "version": "1.0.2",
+        "version": "1.0.6",
         "download_url": "https://www.hyakusyouen.com/app/download/13561025549/JUZUJUZU.zip?t=1798249379"
-    },
-    {
-        "folder": "JUZUJUZU",
-        "version": "1.0.2",
-        "download_url": "https://www.hyakusyouen.com/app/download/13561025549/JUZUJUZU.zip?t=1798249379"
-    },
+    }
 ]
