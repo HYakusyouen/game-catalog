@@ -2,31 +2,36 @@
     {
         "folder": "PIECE_SWAP",
         "version": "1.1.2",
-        "download_url": "https://www.hyakusyouen.com/app/download/13561019149/PIECE_SWAP_1_1_2.zip?t=1798425596"
+        "download_url": "https://www.hyakusyouen.com/app/download/13561019149/PIECE_SWAP_1_1_0.zip?t=1798451025"
     },
     {
         "folder": "POSITION_TRADE",
         "version": "1.1.0",
-        "download_url": "https://www.hyakusyouen.com/app/download/13561025549/POSITION_TRADE_1_1_0.zip?t=1798434479"
+        "download_url": "https://www.hyakusyouen.com/app/download/13561025549/POSITION_TRADE_1_1_0.zip?t=1798451457"
     },
     {
         "folder": "PIECE_SLIDE",
         "version": "1.1.0",
-        "download_url": "https://www.hyakusyouen.com/app/download/13561021649/PIECE_SLIDE_1_1_0.zip?t=1798435203"
+        "download_url": "https://www.hyakusyouen.com/app/download/13561021649/PIECE_SLIDE_1_1_0.zip?t=1798449845"
     },
     {
         "folder": "RENMOKU",
         "version": "1.1.0",
-        "download_url": "https://www.hyakusyouen.com/app/download/13561023949/RENMOKU_1_1_0.zip?t=1798434880"
+        "download_url": "https://www.hyakusyouen.com/app/download/13561023949/RENMOKU_1_1_0.zip?t=1798450005"
     },
     {
         "folder": "LINE_REMOVE",
         "version": "1.1.0",
-        "download_url": "https://www.hyakusyouen.com/app/download/13557389349/LINE_REMOVE_1_1_0.zip?t=1798438951"
+        "download_url": "https://www.hyakusyouen.com/app/download/13557389349/LINE_REMOVE_1_1_0.zip?t=1798450005"
     },
     {
         "folder": "JUZUJUZU",
         "version": "1.1.0",
-        "download_url": "https://www.hyakusyouen.com/app/download/13558391249/JUZUJUZU_1_1_0.zip?t=1798436661"
-    }
+        "download_url": "https://www.hyakusyouen.com/app/download/13558391249/JUZUJUZU_1_1_0.zip?t=1798451030"
+    },
+    {
+        "folder": "PUSH_LINE",
+        "version": "1.1.0",
+        "download_url":  "https://www.hyakusyouen.com/app/download/13556992349/PUSH_LINE.zip?t=1798450410"
+    },  
 ]
