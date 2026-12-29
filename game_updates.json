@@ -1,37 +1,79 @@
 [
     {
+        "id": "①PIECE_SWAP",
+        "name": "ピース交換パズル",
+        "category": "一人ゲーム",
         "folder": "PIECE_SWAP",
         "version": "1.1.2",
+        "exe": "menu/PIECE_SWAP_MENU.exe",
+        "icon": "PIECE_SWAP.png",
+        "description": "散らばっているピースを組み替えるジグゾーパズル",
         "download_url": "https://www.hyakusyouen.com/app/download/13561019149/PIECE_SWAP_1_1_0.zip?t=1798451025"
     },
     {
+        "id": "②POSITION_TRADE",
+        "name": "交互移動パズル",
+        "category": "一人ゲーム",
         "folder": "POSITION_TRADE",
         "version": "1.1.0",
+        "exe": "menu/POSITION_TRADE_MENU.exe",
+        "icon": "POSITION_TRADE.png",
+        "description": "２種の駒を移動させて位置を入れ替えるパズル",
         "download_url": "https://www.hyakusyouen.com/app/download/13561025549/POSITION_TRADE_1_1_0.zip?t=1798451457"
     },
     {
+        "id": "③PIECE_SLIDE",
+        "name": "スライドパズル",
+        "category": "一人ゲーム",
         "folder": "PIECE_SLIDE",
         "version": "1.1.0",
+        "exe": "menu/PIECE_SLIDE_MENU.exe",
+        "icon": "PIECE_SLIDE.png",
+        "description": "ピースを上下左右にスライドして画像を完成させるパズル",
         "download_url": "https://www.hyakusyouen.com/app/download/13561021649/PIECE_SLIDE_1_1_0.zip?t=1798449845"
     },
     {
+        "id": "④RENMOKU",
+        "name": "３〜５連目",
+        "category": "対戦ゲーム",
         "folder": "RENMOKU",
         "version": "1.1.0",
+        "exe": "menu/RENMOKU_MENU.exe",
+        "icon": "RENMOKU.png",
+        "description": "二人で駒を交互に置き、指定した数の連目を競うゲーム",
         "download_url": "https://www.hyakusyouen.com/app/download/13561023949/RENMOKU_1_1_0.zip?t=1798450005"
     },
     {
+        "id": "⑤LINE_REMOVE",
+        "name": "ライン消去パズル",
+        "category": "一人ゲーム",
         "folder": "LINE_REMOVE",
         "version": "1.1.0",
+        "exe": "menu/LINE_REMOVE_MENU.exe",
+        "icon": "LINE_REMOVE.png",
+        "description": "ブロックを配置してラインを消すパズル",
         "download_url": "https://www.hyakusyouen.com/app/download/13557389349/LINE_REMOVE_1_1_0.zip?t=1798450005"
     },
     {
+        "id": "⑥JUZUJUZU",
+        "name": "数珠パズル",
+        "category": "一人ゲーム",
         "folder": "JUZUJUZU",
         "version": "1.1.0",
+        "exe": "menu/JUZUJUZU_MENU_final.exe",
+        "icon": "JUZUJUZU.png",
+        "description": "数珠の色を入れ替えて完成させるパズル",
         "download_url": "https://www.hyakusyouen.com/app/download/13558391249/JUZUJUZU_1_1_0.zip?t=1798451030"
     },
     {
+        "id": "⑦PUSH_LINE",
+        "name": "駒突出連目",
+        "category": "対戦ゲーム",
         "folder": "PUSH_LINE",
         "version": "1.1.0",
+        "exe": "menu/PUSH_LINE_MENU.exe",
+        "icon": "PUSH_LINE.png",
+        "description": "碁盤外に駒を突き出しながら駒を並べる対戦ゲーム",
         "download_url": "https://www.hyakusyouen.com/app/download/13556992349/PUSH_LINE_1_1_0.zip?t=1798471887"
     }
 ]
