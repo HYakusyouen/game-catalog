@@ -5,6 +5,7 @@
         "category": "一人ゲーム",
         "folder": "PIECE_SWAP",
         "version": "1.1.2",
+        "sha256": "2e9a8d2982e426855b9ff754e094304148de74b3340ff15acb5173269c87e331",
         "exe": "menu/PIECE_SWAP_MENU.exe",
         "icon": "PIECE_SWAP.png",
         "description": "散らばっているピースを組み替えるジグゾーパズル",
